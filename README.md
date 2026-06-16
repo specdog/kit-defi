@@ -1,0 +1,1 @@
+# kit-defi\n\nDeFi protocol spec template for dotdog\n\nBuilt for [dotdog](https://github.com/specdog/dotdog).\n\n## Usage\n\n```bash\nnpm install -g dotdog\ndotdog kit init defi\ndotdog validate\n```\n\n## License\n\nMIT
