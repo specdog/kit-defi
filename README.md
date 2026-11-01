@@ -19,3 +19,7 @@ dotdog validate
 ## License
 
 MIT
+
+## Author
+
+A specdog project by **[Justin DiClemente](https://github.com/logohere)**.
